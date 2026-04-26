@@ -1,2 +1,4 @@
 Get the user data..
 processing the data ..
+
+creating new avatar for the user
